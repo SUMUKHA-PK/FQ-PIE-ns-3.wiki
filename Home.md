@@ -5,3 +5,5 @@
 * 11-10-18: Added information about FQ-PIE
 
 * 12-10-18(onwards): Read up the PIE ns3 code and understand how to integrate FQ based on FQ-CoDel
+
+* 20-10-18: Added some points about FQ-CoDel
