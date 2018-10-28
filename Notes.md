@@ -1,0 +1,1 @@
+Functions that are used in pie-queue-disc are not used anywhere. I can only assume that its been used internally by the traffic control mechanism that  has been already constructed by ns3 and not visible for the programmer here
