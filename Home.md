@@ -139,3 +139,32 @@
 ---
 
 * 24-10-18: Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed
+
+No Flow queueing in Codel, single queue:
+```
+CoDelQueueDisc::CoDelQueueDisc ()
+  : QueueDisc (QueueDiscSizePolicy::SINGLE_INTERNAL_QUEUE),
+    m_count (0),
+    m_lastCount (0),
+    m_dropping (false),
+    m_recInvSqrt (~0U >> REC_INV_SQRT_SHIFT),
+    m_firstAboveTime (0),
+    m_dropNext (0),
+    m_state1 (0),
+    m_state2 (0),
+    m_state3 (0),
+    m_states (0)
+{
+  NS_LOG_FUNCTION (this);
+}
+```
+The flow queueing factor of "multiple queues" added in FQ-Codel:
+
+```
+FqCoDelQueueDisc::FqCoDelQueueDisc ()
+  : QueueDisc (QueueDiscSizePolicy::MULTIPLE_QUEUES, QueueSizeUnit::PACKETS),
+    m_quantum (0)
+{
+  NS_LOG_FUNCTION (this);
+}
+```
