@@ -78,6 +78,63 @@
     ```
 ---
 
+### About FQ-PIE
+
+1. FQ-PIE is the combination of FQ-CoDel's FlowQueue logic with PIE queue management on every dynamically created sub-queue.
+
+2. Goal - Control queuing delays while sharing bottleneck capacity relatively evenly among competing flows.
+
+3. We set each instance of PIE to use timestamps (ts) rather than departure rate estimation (dre) in the context of FQ-PIE.
+
+
+![FQ-PIE parameters/options](images/FQ-PIE-parameters.png)
+
+4. FQ-PIE Parameters
+  
+    a. **target**: The acceptable persistent queue delay. Drop probability increases as queue delay increases higher than _target_.
+
+    b. **tupdate**: The frequency of drop probability recalculation.
+
+    c. **alpha and beta** are drop probability weights.
+
+    d. **max_burst**: The maximum period of time that PIE does not drop/mark packets.
+
+    e. **max_ecnth**: When ECN is enabled, PIE drops packets instead of marking them when drop probability becomes higher than ECN probability threshold _max\_ecnth_.
+
+    f. **quantum**: number of bytes a queue can be served before being moved to the tail of old queues list.
+
+    g. **limit**: hard size limit of all queues  managed by an instance of the fq_pie scheduler.
+
+    h. **flows**: number of flow queues that fq_pie creates and manages.
+
+5. FQ-PIE Options
+    
+    a. [no] ecn: enable (**ecn**) or disable (**noecn**) ECN marking for ECN-enabled TCP flows.
+
+    b. [no] capdrop: enable (**capdrop**) or disable (**nocapdrop**) cap drop adjustment.
+
+    c. [no] derand: enable or disable drop probability de-randomisation. De-randomisation eliminates the problem of dropping packets too close or too far.
+
+    d. onoff: enable turning FQ-PIE on and off depending on queue load. PIE turns on when over 1/3 of queue becomes full.
+
+    e. [dre/ts]: calculate queue delay using departure rate estimation (dre) or timestamps (ts).
+    
+    
+---
+
+### About FQ
+
+1. The intention of FQ-CoDel's scheduler is to give each flow its own queue, hence the term 'flow queuing'. Rather than a perfect realization of this, a hashing based scheme is used, where flows are hashed into a number of buckets, each of which has its own queue.
+
+2. The number of buckets is configurable and presently defaults to 1024 in the Linux implementation.
+
+3. By default, the flow hashing is performed on the 5-tuple of source and destination IP addresses, source and destination port numbers, and protocol number.
+
+4. FQ-CoDel's DRR scheduler is byte-based, employing a DRR mechanism between queues. This works by keeping a track of the current number of "byte-credits" of each queue. This number is initialized to the configurable quantum; each time a queue gets dequeue opportunity, it gets to dequeue packets, thus decreasing the number of credits by the packet size for each packet. This continues until the value of the byte credits counter becomes zero or less, at which point the counter is increased by one quantum, and the dequeue opportunity ends.
+
+
+---
+
 * 12-10-18(onwards): Read up the PIE ns3 code and understand how to integrate FQ based on FQ-CoDel
 
 * 20-10-18: Added some points about FQ-CoDel
