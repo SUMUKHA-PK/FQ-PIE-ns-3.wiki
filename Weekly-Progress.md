@@ -1,0 +1,18 @@
+# Weekly Progress
+
+##  Week 1 (September 29 - October 6)
+* Created github repository and added ns3 files.
+* Read about Queue Management and Bufferbloat problem.
+
+## Week 2 (October 7 - October 14)
+* Read about Active Queue Management (**R**andom **E**arly **D**etection).
+* Read RFC 8033 about PIE, added points to README (Later shifted to Wiki).
+* Read about **F**low **Q**ueuing (links mentioned in README).
+* Read about FQ-CoDel and CoDel to understand the how FQ works.
+
+## Week 3 (October 14 - October 21)
+* Discussion with PhD scholar about further progress and clarified misconceptions about the protocols.
+* Trying to understand code of PIE and PIE-example
+
+## Week 4 (October 22 - October 29)
+* Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed (mentioned in [readme])(https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/wiki#24-10-18)
