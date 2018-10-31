@@ -138,7 +138,8 @@
 
 ---
 
-* 24-10-18: Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed
+### 24-10-18: 
+Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed
 
 No Flow queueing in Codel, single queue:
 ```
