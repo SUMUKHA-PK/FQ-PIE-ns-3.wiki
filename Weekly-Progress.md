@@ -16,5 +16,6 @@
 
 ## Week 4 (October 22 - October 29)
 * Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed (mentioned in [readme](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/wiki#24-10-18))
+* Finding out ways to implement FQ-PIE
 
-## Week 5
+## Week 5 (October 30 - )
