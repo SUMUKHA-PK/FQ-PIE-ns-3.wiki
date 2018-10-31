@@ -1,9 +1,5 @@
 # Welcome to the FQ-PIE-ns-3 wiki!
 
-* 29-9-18: Added ns3 dev to the repo
-
-* 11-10-18: Added information about FQ-PIE
-
 ### About the protocol PIE: 
 
 1. FQ-PIE is FlowQueue combined with Proportional Integral controller Enhanced (PIE) algorithm to address the problem of bufferbloat in the network. 
