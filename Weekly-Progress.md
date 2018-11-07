@@ -18,4 +18,8 @@
 * Studied ns3 code of pie-example, pie-queue-disc, codel, fq-codel. Obtained a basic idea of how exactly the codes work and how exactly our part of the port must be executed (mentioned in [readme](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/wiki#24-10-18)).
 * Finding out ways to implement FQ-PIE.
 
-## Week 5 (October 30 - )
+## Week 5 (October 30 - November 6)
+* Made changed in fq-pie-example.cc, fq-pie,queue-disc.cc and fq-pie-queue-disc.h. 
+* Further todo - 
+       Make changes in fq-pie-queue-disc, cc and h.
+  Fq-pie-example is completed. We can also implement other topologies that highlight the Flow queueing phenomenon. 
