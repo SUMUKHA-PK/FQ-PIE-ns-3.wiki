@@ -183,8 +183,6 @@ So, when we write a test/example file, we need to build appropriate topology and
 
 * In pie-queue-disc, the Calculate P has not considered certain portions, find out why.
 
-* 
-
 Other parameters of PIE have to be plugged into the functions. (Parameters must be independent for each queue, which is maintained as a flow in the form of a std::list)
 
 **Implementation of fq-pie-example.cc**
