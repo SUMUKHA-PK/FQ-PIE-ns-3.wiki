@@ -171,24 +171,3 @@ The part where traffic control is added in pie-example:
 So, when we write a test/example file, we need to build appropriate topology and change the above parameter to link to fq-pie
 
 ---
-
-**Implementation of fq-pie-queue-disc.cc**
-* Doenqueue : The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue)
-
-* Dodequeue : Here the DRR algorithm is used in order to determine which queue has to dequeue. While checking for flows to dequeue, new flows are checked first. A flow is rendered old right after its checked for a packet to DQ. If there are no appropriate packets in new flow, an old flow is considered. (Dont know how old and new flows are populated, debate on this)
-
-* The ```QueueDiscSizePolicy``` is set to ```MULTIPLE_QUEUES```, we still have to figure out about the addition of quantum of deficit to the queues(DRR related- added to how many of the queues and when)
-
-* Existance of packet filters in fq-pie is to be debated
-
-* In pie-queue-disc, the Calculate P has not considered certain portions, find out why.
-
-Other parameters of PIE have to be plugged into the functions. (Parameters must be independent for each queue, which is maintained as a flow in the form of a std::list)
-
-**Implementation of fq-pie-example.cc**
-Currently the changes are limited to installing a different traffic control mechanism in the same topology as used for pie-example. All these necessary changes and dependency requirements are met. Further plans are to write a new topology for the same.
-
-**Implementation of fq-pie-queue-disc.h**  
-* New functions used are to be added in here along with the variables and constants. Unused variables and functions have to be cleaned up.
-* A new flow class called ```FqPieFlow``` was added to maintain the multiple flows. So the flows will be maintained in a list, each based on this class. 
-
