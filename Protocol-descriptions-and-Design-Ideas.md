@@ -168,8 +168,8 @@ The part where traffic control is added in pie-example:
 ```
  queueDiscs = tchPie.Install (devn2n3);
 ```
-
 So, when we write a test/example file, we need to build appropriate topology and change the above parameter to link to fq-pie
+
 ---
 
 **Implementation of fq-pie-queue-disc.cc**
