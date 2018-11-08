@@ -171,4 +171,9 @@ The part where traffic control is added in pie-example:
 
 So, when we write a test/example file, we need to build appropriate topology and change the above parameter to link to fq-pie
 
-*Implementation of fq-pie-queue-disc.cc*
+**Implementation of fq-pie-queue-disc.cc**
+* Doenqueue : The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue)
+
+* Dodequeue : Here the DDR algo is used in order to determine which queue has to dequeue. 
+
+Other parameters of PIE have to be plugged into the functions. (Parameters must be independent for each queue, which is maintained as a flow in the form of a std::list)
