@@ -189,5 +189,6 @@ Other parameters of PIE have to be plugged into the functions. (Parameters must 
 Currently the changes are limited to installing a different traffic control mechanism in the same topology as used for pie-example. All these necessary changes and dependency requirements are met. Further plans are to write a new topology for the same.
 
 **Implementation of fq-pie-queue-disc.h**  
-New functions used are to be added in here along with the variables and constants. Unused variables and functions have to be cleaned up.
+* New functions used are to be added in here along with the variables and constants. Unused variables and functions have to be cleaned up.
+* A new flow class called ```FqPieFlow``` was added to maintain the multiple flows. So the flows will be maintained in a list, each based on this class. 
 
