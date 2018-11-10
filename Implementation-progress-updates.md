@@ -26,7 +26,19 @@ Assigning the queue disc to the flow-> ```flow->SetQueueDisc (qd);```
 Other parameters of PIE have to be plugged into the functions. (Parameters must be independent for each queue, which is maintained as a flow in the form of a std::list)
 
 ### Implementation of fq-pie-example.cc
+
+The following topology is set up:
+```
+   10Mb/s, 2ms                            10Mb/s, 4ms
+   n0--------------|                    |---------------n4
+                   |    1.5Mbps, 20ms   |
+                   n2------------------n3
+      10Mb/s, 3ms  |  QueueLimit = 100  |    10Mb/s, 5ms
+   n1--------------|                    |---------------n5
+  
+```
 Currently the changes are limited to installing a different traffic control mechanism in the same topology as used for pie-example. All these necessary changes and dependency requirements are met. Further plans are to write a new topology for the same.
+To check whether Flow queueing is happening, we set one of the nodeContainers to have UDP and other as TCP as their Transport Protocol. This enables us to figure out if both TCP and UDP have a fair chance at the bottleneck in the topology of the network. 
 
 ### Implementation of fq-pie-queue-disc.h
 * New functions used are to be added in here along with the variables and constants. Unused variables and functions have to be cleaned up.
