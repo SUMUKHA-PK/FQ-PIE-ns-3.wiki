@@ -16,6 +16,8 @@ Assigning the queue disc to the flow-> ```flow->SetQueueDisc (qd);```
 
 * **DoDequeue :** Here the DRR algorithm is used in order to determine which queue has to dequeue. While checking for flows to dequeue, new flows are checked first. A flow is rendered old right after its checked for a packet to DQ. If there are no appropriate packets in new flow, an old flow is considered. (Dont know how old and new flows are populated, debate on this)
 
+* **CalculateP :** This is linked to ```Simulator::Schedule()``` which runs this function every ```mt_Update``` unit of time. Here we need to make the function to run for every queue/flow that is present. Thus necessary changes have been made.
+ 
 * The ```QueueDiscSizePolicy``` is set to ```MULTIPLE_QUEUES```, we still have to figure out about the addition of quantum of deficit to the queues(DRR related- added to how many of the queues and when)
 
 
