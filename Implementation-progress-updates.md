@@ -43,4 +43,4 @@ To check whether Flow queueing is happening, we set one of the nodeContainers to
 ### Implementation of fq-pie-queue-disc.h
 * New functions used are to be added in here along with the variables and constants. Unused variables and functions have to be cleaned up.
 * A new flow class called ```FqPieFlow``` was added to maintain the multiple flows. So the flows will be maintained in a list, each based on this class. 
-
+* Variables like ```ObjectFactory m_flowFactory``` , ```ObjectFactory m_queueDiscFactory``` , ```std::list<Ptr<FqPieFlow> > m_newFlows``` , ```std::list<Ptr<FqPieFlow> > m_oldFlows``` are added to facilitate the added features.
