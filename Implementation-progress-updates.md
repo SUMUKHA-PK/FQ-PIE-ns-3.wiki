@@ -1,6 +1,6 @@
 
 ### Implementation of fq-pie-queue-disc.cc
-* **Doenqueue :** The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue). The routine for enqueuing must be :   
+* **DoEnqueue :** The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue). The routine for enqueuing must be :   
 1. Find where the packet must be hashed to.
 2. If there is no matching hash, create a new flow.  
 3. If the packet filter is not able to hash the packet, drop the packet(doesnt belong here) 
@@ -14,7 +14,7 @@ Assigning the queue disc to the flow-> ```flow->SetQueueDisc (qd);```
 7. If the packet passes all the above conditions, it is enqueued. Like shown : ```bool retval = qd->GetInternalQueue (0)->Enqueue (item);```
  
 
-* **Dodequeue : **Here the DRR algorithm is used in order to determine which queue has to dequeue. While checking for flows to dequeue, new flows are checked first. A flow is rendered old right after its checked for a packet to DQ. If there are no appropriate packets in new flow, an old flow is considered. (Dont know how old and new flows are populated, debate on this)
+* **DoDequeue :**Here the DRR algorithm is used in order to determine which queue has to dequeue. While checking for flows to dequeue, new flows are checked first. A flow is rendered old right after its checked for a packet to DQ. If there are no appropriate packets in new flow, an old flow is considered. (Dont know how old and new flows are populated, debate on this)
 
 * The ```QueueDiscSizePolicy``` is set to ```MULTIPLE_QUEUES```, we still have to figure out about the addition of quantum of deficit to the queues(DRR related- added to how many of the queues and when)
 
