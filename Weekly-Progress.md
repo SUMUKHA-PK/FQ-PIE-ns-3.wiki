@@ -23,3 +23,7 @@
 * Further todo - 
        Make changes in fq-pie-queue-disc, cc and h.
   Fq-pie-example is completed. We can also implement other topologies that highlight the Flow queueing phenomenon. 
+
+## Week 6 (November 7 - )
+* Basic skeleton of code completed (fq-pie-queue-disc {.h,.cc}, fq-pie-example.cc) .
+* Further checks for logical errors is being done. 
