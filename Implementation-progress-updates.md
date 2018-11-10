@@ -1,6 +1,6 @@
 
 ### Implementation of fq-pie-queue-disc.cc
-* **Doenqueue : ** The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue). The routine for enqueuing must be :   
+* **Doenqueue :** The incoming packet is hashed on to the right queue using, ```h = item->Hash (m_perturbation) % m_flows;``` or ```h = ret % m_flows;```. Then the dropping routine occurs the queues. (To be thought of, based on which queue drops occur in and how the queues enqueue). The routine for enqueuing must be :   
 1. Find where the packet must be hashed to.
 2. If there is no matching hash, create a new flow.  
 3. If the packet filter is not able to hash the packet, drop the packet(doesnt belong here) 
