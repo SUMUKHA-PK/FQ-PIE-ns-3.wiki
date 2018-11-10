@@ -6,13 +6,11 @@
         3. If the packet filter is not able to hash the packet, drop the packet(doesnt belong here)  
         4. After the above routine to manage flow queueing, PIE takes over.  
         5. Here we have to change PIE to work on the flow/queue we have chosen to hash the packet in. (This is done by assigning the selected flows, queue disc to the PIE algorithm to work on. 
-     ```
-      flow = m_flowFactory.Create<FqPieFlow> ();
+``` flow = m_flowFactory.Create<FqPieFlow> ();
       qd = m_queueDiscFactory.Create<QueueDisc> ();
       qd->Initialize ();
-      flow->SetQueueDisc (qd);
-     ```  
-      6. After this, rest is the DropEarly or Drop-due-to-no-space routine.  
+      flow->SetQueueDisc (qd);```
+        6. After this, rest is the DropEarly or Drop-due-to-no-space routine.  
 
 
 * Dodequeue : Here the DRR algorithm is used in order to determine which queue has to dequeue. While checking for flows to dequeue, new flows are checked first. A flow is rendered old right after its checked for a packet to DQ. If there are no appropriate packets in new flow, an old flow is considered. (Dont know how old and new flows are populated, debate on this)
