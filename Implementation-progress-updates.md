@@ -6,10 +6,10 @@
         3. If the packet filter is not able to hash the packet, drop the packet(doesnt belong here)  
         4. After the above routine to manage flow queueing, PIE takes over.  
         5. Here we have to change PIE to work on the flow/queue we have chosen to hash the packet in. (This is done by assigning the selected flows, queue disc to the PIE algorithm to work on. 
-``` flow = m_flowFactory.Create<FqPieFlow> ();
-      qd = m_queueDiscFactory.Create<QueueDisc> ();
-      qd->Initialize ();
-      flow->SetQueueDisc (qd); ```    
+Create a new flow ->``` flow = m_flowFactory.Create<FqPieFlow> ();```
+Create a new queue disc->  ```qd = m_queueDiscFactory.Create<QueueDisc> ();```
+Inititalising the queue disc -> ```qd->Initialize ();```
+Assigning the queue disc to the flow-> ```flow->SetQueueDisc (qd);```  
 
         6. After this, rest is the DropEarly or Drop-due-to-no-space routine.  
 
