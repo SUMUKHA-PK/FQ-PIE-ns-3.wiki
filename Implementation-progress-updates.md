@@ -9,7 +9,8 @@
 ``` flow = m_flowFactory.Create<FqPieFlow> ();
       qd = m_queueDiscFactory.Create<QueueDisc> ();
       qd->Initialize ();
-      flow->SetQueueDisc (qd);```  
+      flow->SetQueueDisc (qd);```    
+
         6. After this, rest is the DropEarly or Drop-due-to-no-space routine.  
 
 
