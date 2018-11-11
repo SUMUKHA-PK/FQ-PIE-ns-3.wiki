@@ -38,10 +38,19 @@ n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having 
 |    Random Drops   | 3512 |   483  |
 | Queue limit Drops |  454 |    0   |
 
+
+***
+
+# Conclusion
+
+Fq-PIE is a drastic increment over the already existing  problem and handles the buffer bloat problem really well. As comparision with FqCodel is not done yet it is currently not possible to declare it to be better than FqCodel. These results are only representative of how better FqPie is with respect to Pie.
+
+
 ***
 
 # Further
 * Comparison with FqCodel and Codel is yet to be done as a test-suite could not be prepared.
+* CAKE implementation and comparison with FqPIE
 * Only Basic FQ-PIE has been implemented. A enhanced version can be used for better results. [Enhanced PIE](https://tools.ietf.org/html/rfc8033#appendix-B)
 
 
