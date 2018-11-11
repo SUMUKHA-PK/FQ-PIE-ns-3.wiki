@@ -43,7 +43,9 @@ n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having 
 
 # Conclusion
 
-Fq-PIE is a drastic increment over the already existing  problem and handles the buffer bloat problem really well. As comparision with FqCodel is not done yet it is currently not possible to declare it to be better than FqCodel. These results are only representative of how better FqPie is with respect to Pie.
+* Fq-PIE is a drastic increment over the already existing  problem and handles the buffer bloat problem really well. 
+* As comparision of Fq-PIE with other AQMs is not done it is currently not possible to compare its performance with others. 
+* These results are only representative of how better FqPie is with respect to Pie.
 
 
 ***
