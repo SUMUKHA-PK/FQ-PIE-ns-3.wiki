@@ -19,14 +19,20 @@ All the ClientHelpers(n0, n1) with TCP sockets installed
 ### Test 2:
 n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having enough size in the queue it dropped a lot of packets. Also this caused an error in PIE simulation and this case was suppressed to get the results.
 
+***
+
 # Result
 * Only when there are TCP Packets in the network:
-![TCP Only](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP.png)
+<img src="https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP.png" alt="TCP Only"  width="100%"/>
 
 * When there are both TCP and UDP packets in the network:
-![TCP and UDP](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png)
+<img src="https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png" alt="TCP and UDP"  width="100%"/>
+
+***
 
 # Further
 * Comparison with FqCodel and Codel is yet to be done as a test-suite could not be prepared.
 * Only Basic FQ-PIE has been implemented. A enhanced version can be used for better results. [Enhanced PIE](https://tools.ietf.org/html/rfc8033#appendix-B)
 
+
+***
