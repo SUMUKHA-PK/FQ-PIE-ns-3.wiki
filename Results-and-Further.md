@@ -25,8 +25,18 @@ n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having 
 * Only when there are TCP Packets in the network:
 <img src="https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP.png" alt="TCP Only"  width="100%"/>
 
+|       Drops       | PIE | FQ-PIE |
+|:-----------------:|:---:|:------:|
+|    Random Drops   | 204 |    0   |
+| Queue limit Drops |  0  |    0   |
+
 * When there are both TCP and UDP packets in the network:
 <img src="https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png" alt="TCP and UDP"  width="100%"/>
+
+|       Drops       |  PIE | FQ-PIE |
+|:-----------------:|:----:|:------:|
+|    Random Drops   | 3512 |   483  |
+| Queue limit Drops |  454 |    0   |
 
 ***
 
