@@ -1,0 +1,19 @@
+Comparison for Fq-PIE and PIE has been done in ns3 using a dumbbell topology with bottleneck as follows:
+
+```
+   10Mb/s, 2ms                            10Mb/s, 4ms
+   n0--------------|                    |---------------n4
+                   |    1.5Mbps, 20ms   |
+                   n2------------------n3
+      10Mb/s, 3ms  |  QueueLimit = 100  |    10Mb/s, 5ms
+   n1--------------|                    |---------------n5
+  
+```
+The same test case was used to simulate the Fq-PIE and PIE so as to get more truthful result and the cases were run many times to get a accurate value.
+
+* Test Case 1:
+All the ClientHelpers(n0, n1) with TCP sockets installed
+
+* Test Case 2:
+n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having enough size in the queue it dropped a lot of packets. Also this caused an error in PIE simulation and this case was suppressed to get the results.
+
