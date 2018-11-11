@@ -20,7 +20,11 @@ All the ClientHelpers(n0, n1) with TCP sockets installed
 n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having enough size in the queue it dropped a lot of packets. Also this caused an error in PIE simulation and this case was suppressed to get the results.
 
 # Result
+* Only when there are TCP Packets in the network:
+![TCP Only](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP.png)
 
+* When there are both TCP and UDP packets in the network:
+!![TCP and UDP](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png)
 
 # Further
 * Comparison with FqCodel and Codel is yet to be done as a test-suite could not be prepared.
