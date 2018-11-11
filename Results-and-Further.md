@@ -24,7 +24,7 @@ n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having 
 ![TCP Only](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP.png)
 
 * When there are both TCP and UDP packets in the network:
-!![TCP and UDP](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png)
+![TCP and UDP](https://github.com/SUMUKHA-PK/FQ-PIE-ns-3/blob/master/images/TCP_UDP.png)
 
 # Further
 * Comparison with FqCodel and Codel is yet to be done as a test-suite could not be prepared.
