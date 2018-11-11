@@ -24,6 +24,11 @@
        Make changes in fq-pie-queue-disc, cc and h.
   Fq-pie-example is completed. We can also implement other topologies that highlight the Flow queueing phenomenon. 
 
-## Week 6 (November 7 - )
+## Week 6 (November 7 - 10)
 * Basic skeleton of code completed (fq-pie-queue-disc {.h,.cc}, fq-pie-example.cc) .
 * Further checks for logical errors is being done. 
+
+## November 11
+* Completed files fq-pie-queue-disc {.h,.cc} in /src/traffic-control/model
+* Completed example of fq-pie in /src/traffic-control/examples
+* Testing is completed, provides excellent results when pitted against PIE. 
