@@ -1,4 +1,4 @@
-## Tests
+# Tests
 
 Comparison for Fq-PIE and PIE has been done in ns3 using a dumbbell topology with bottleneck as follows:
 
@@ -13,9 +13,16 @@ Comparison for Fq-PIE and PIE has been done in ns3 using a dumbbell topology wit
 ```
 The same test case was used to simulate the Fq-PIE and PIE so as to get more truthful result and the cases were run many times to get a accurate value.
 
-*** Test 1:**
+### Test 1:
 All the ClientHelpers(n0, n1) with TCP sockets installed
 
-*** Test 2:**
+### Test 2:
 n0 with UDP and n1 with TCP. In this PIE failed miserably and due to not having enough size in the queue it dropped a lot of packets. Also this caused an error in PIE simulation and this case was suppressed to get the results.
+
+# Result
+
+
+# Further
+* Comparison with FqCodel and Codel is yet to be done as a test-suite could not be prepared.
+* Only Basic FQ-PIE has been implemented. A enhanced version can be used for better results. [Enhanced PIE](https://tools.ietf.org/html/rfc8033#appendix-B)
 
