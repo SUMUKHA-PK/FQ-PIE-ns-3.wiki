@@ -52,7 +52,9 @@ All measurements for throughput was measured using n8-n9 and n8-n10 links.
 
 ___
 
-* 
+* Fq-PIE and Fq-CoDel Comparison
+
+( Almost all the parameters were kept similar to get a close enough comparison)
 
 |       Output      | Fq-PIE | Fq-Codel |
 |:-----------------:|:------:|:--------:|
