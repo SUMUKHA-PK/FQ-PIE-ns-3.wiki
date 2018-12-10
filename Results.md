@@ -52,17 +52,17 @@ All measurements for throughput was measured using n8-n9 and n8-n10 links.
 
 ___
 
-* Fq-PIE and Fq-CoDel Comparison
+* Fq-PIE, Fq-CoDel, PIE, CoDel Comparison
 
 ( Almost all the parameters were kept similar to get a close enough comparison)
 
-|       Output      | Fq-PIE | Fq-CoDel |
-|:-----------------:|:------:|:--------:|
-|       Drops       |  68197 |   84424  |
-|     TCP (Mbps)    |  4.01  |   4.36   |
-| TCP (Packets / s) | 500.35 |  543.56  |
-|     UDP (Mbps)    |  6.16  |   5.92   |
-| UDP (Packets / s) | 748.69 |  719.22  |
+| Output            | Fq-PIE | Fq-CoDel | PIE    | CoDel  |
+|-------------------|--------|----------|--------|--------|
+| Drops             | 68197  | 84424    | 82671  | 82637  |
+| TCP (Mbps)        | 4.01   | 4.36     | 0.52   | 0.48   |
+| TCP (Packets / s) | 500.35 | 543.57   | 64.87  | 60.48  |
+| UDP (Mbps)        | 5.51   | 5.34     | 4.38   | 4.42   |
+| UDP (Packets / s) | 667.88 | 648.53   | 531.73 | 536.93 |
 
 
 ***
@@ -70,6 +70,7 @@ ___
 # Conclusion
 
 * Fq-PIE and Fq-CoDel have comparable throughputs
+* PIE and CoDel are not fair when both TCP and UDP packets are present
 * Fq-PIE is however better than Fq-CoDel in case of preventing buffer bloat as it reduces the number of drops significantly compared to Fq-CoDel.
 ***
 
