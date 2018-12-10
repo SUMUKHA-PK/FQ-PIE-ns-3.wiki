@@ -81,4 +81,6 @@ ___
 # References
 * [Fq-PIE 7-flows Example](https://raw.githubusercontent.com/SUMUKHA-PK/FQ-PIE-ns-3/master/ns3/src/traffic-control/examples/fq-pie-example-udp-7-flows.cc)
 * [Fq-CoDel 7-flows Example](https://raw.githubusercontent.com/SUMUKHA-PK/FQ-PIE-ns-3/master/ns3/src/traffic-control/examples/fq-codel-example-udp-7-flows.cc)
+* [PIE 7-flows Example](https://raw.githubusercontent.com/SUMUKHA-PK/FQ-PIE-ns-3/master/ns3/src/traffic-control/examples/pie-example-udp-7-flows.cc)
+* [CoDel 7-flows Example](https://raw.githubusercontent.com/SUMUKHA-PK/FQ-PIE-ns-3/master/ns3/src/traffic-control/examples/codel-example-udp-7-flows.cc)
 ***
