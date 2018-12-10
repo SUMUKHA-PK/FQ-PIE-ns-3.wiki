@@ -56,7 +56,7 @@ ___
 
 ( Almost all the parameters were kept similar to get a close enough comparison)
 
-|       Output      | Fq-PIE | Fq-Codel |
+|       Output      | Fq-PIE | Fq-CoDel |
 |:-----------------:|:------:|:--------:|
 |       Drops       |  68197 |   84424  |
 |     TCP (Mbps)    |  4.01  |   4.36   |
