@@ -43,7 +43,7 @@
       ```c
       if ( (PIE->qdelay_old_ < QDELAY_REF/2 && PIE->drop_prob_ < 0.2)
           || (queue_.byte_length() <= 2 * MEAN_PKTSIZE) )
-              return ENQUE;
+              return ENQUEUE;
       else
         randomly drop the packet with a probability of
         PIE->drop_prob_.
